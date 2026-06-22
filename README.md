@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Praveen Kumar S 👋
 
-<!--
-**prvnkumar-dev/prvnkumar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student at SRM University
+🎓 BCA – VIT Vellore (2024)
 
-Here are some ideas to get you started:
+💻 MERN Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- React.js
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
+- Java
+- Python
+- Fastapi
+- Postgresql
+- REST APIs
+- Git & GitHub
+
+## Experience
+
+ReactJS Developer Intern
+Annular Technologies
+
+## Featured Projects
+
+### Fitness Tracker
+MERN-based fitness tracking application.
+
+### Zomato Clone
+Responsive food ordering UI.
+
+## Achievements
+🏆 Top 10 Capstone Project Award – Fitness Tracker Project
+
+## Contact
+
+📧 praveen.kumars.job@gmail.com
+
+🔗 LinkedIn: https://linkedin.com/in/praveen-bca 
